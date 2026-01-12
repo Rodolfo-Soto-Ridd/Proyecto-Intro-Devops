@@ -1,0 +1,3 @@
+#!/bin/sh
+. "$(dirname)"_husky.sh"
+npm run quality
